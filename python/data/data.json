@@ -1,0 +1,3042 @@
+{
+  "club": {
+    "nombre": "Mi Club de Pádel",
+    "ciudad": "Maipu Padel",
+    "logo": null,
+    "titulo": "VISOR",
+    "subtitulo": "Torneos de Pádel",
+    "tanteador_url": "http://localhost:8000",
+    "carnet_design": {
+      "colorPrimario": "#0f172a",
+      "colorSecundario": "#a3e635",
+      "imagenFondo": null,
+      "mostrarLogo": true,
+      "mostrarQR": true,
+      "mostrarFoto": true,
+      "mostrarCategoria": true,
+      "mostrarNumero": true,
+      "validez": "Temporada 2026",
+      "reglamento": "Presentar carnet para reservar cancha.\nLos turnos se abonan en recepción o por transferencia.\nEl club no se responsabiliza por objetos perdidos.\nRespetar horarios y compañeros de juego.",
+      "pieReverso": "Gracias por ser parte del club",
+      "plantilla": "Clásico",
+      "caras": {
+        "frente": {
+          "elementos": [
+            {
+              "id": "cl_barra",
+              "tipo": "barra",
+              "x": 0,
+              "y": 0,
+              "w": 1.8,
+              "h": 100,
+              "visible": true,
+              "color": "secundario",
+              "radio": 0
+            },
+            {
+              "id": "cl_logo",
+              "tipo": "logo",
+              "x": 4.5,
+              "y": 7,
+              "w": 9,
+              "h": 15,
+              "visible": true,
+              "radio": 22
+            },
+            {
+              "id": "cl_titulo",
+              "tipo": "texto",
+              "x": 15.5,
+              "y": 7,
+              "w": 46,
+              "h": 9,
+              "visible": true,
+              "campo": "titulo",
+              "tamano": 5.2,
+              "color": "claro",
+              "negrita": true,
+              "mayusculas": true
+            },
+            {
+              "id": "cl_sub",
+              "tipo": "texto",
+              "x": 15.5,
+              "y": 16.5,
+              "w": 46,
+              "h": 5,
+              "visible": true,
+              "texto": "CARNET DE SOCIO",
+              "tamano": 3.1,
+              "color": "secundario",
+              "negrita": true
+            },
+            {
+              "id": "cl_validez",
+              "tipo": "etiqueta",
+              "x": 66,
+              "y": 8.5,
+              "w": 29,
+              "h": 9,
+              "visible": true,
+              "campo": "validez",
+              "tamano": 3.1,
+              "fondo": "#00000055",
+              "color": "claro",
+              "radio": 30
+            },
+            {
+              "id": "cl_foto",
+              "tipo": "foto",
+              "x": 5,
+              "y": 38,
+              "w": 23,
+              "h": 54,
+              "visible": true,
+              "radio": 12,
+              "color": "secundario"
+            },
+            {
+              "id": "cl_nombre",
+              "tipo": "texto",
+              "x": 32,
+              "y": 38,
+              "w": 45,
+              "h": 13,
+              "visible": true,
+              "campo": "nombre",
+              "tamano": 10.5,
+              "color": "claro",
+              "negrita": true
+            },
+            {
+              "id": "cl_completo",
+              "tipo": "texto",
+              "x": 32,
+              "y": 52,
+              "w": 40,
+              "h": 6,
+              "visible": true,
+              "campo": "nombreCompleto",
+              "tamano": 3.4,
+              "color": "tenue"
+            },
+            {
+              "id": "cl_cat",
+              "tipo": "etiqueta",
+              "x": 32,
+              "y": 61,
+              "w": 12.5,
+              "h": 8.5,
+              "visible": true,
+              "campo": "categoria",
+              "tamano": 4,
+              "fondo": "secundario",
+              "color": "#0b1220",
+              "radio": 20
+            },
+            {
+              "id": "cl_pos",
+              "tipo": "etiqueta",
+              "x": 46,
+              "y": 61,
+              "w": 12.5,
+              "h": 8.5,
+              "visible": true,
+              "campo": "posicion",
+              "tamano": 4,
+              "fondo": "#ffffff22",
+              "color": "claro",
+              "radio": 20
+            },
+            {
+              "id": "cl_gen",
+              "tipo": "etiqueta",
+              "x": 60,
+              "y": 61,
+              "w": 13,
+              "h": 8.5,
+              "visible": true,
+              "campo": "genero",
+              "tamano": 4,
+              "fondo": "#ffffff22",
+              "color": "claro",
+              "radio": 20
+            },
+            {
+              "id": "cl_num",
+              "tipo": "texto",
+              "x": 32,
+              "y": 74.5,
+              "w": 42,
+              "h": 6,
+              "visible": true,
+              "campo": "numeroSocio",
+              "tamano": 3.6,
+              "color": "claro",
+              "negrita": true
+            },
+            {
+              "id": "cl_qr",
+              "tipo": "qr",
+              "x": 79,
+              "y": 58,
+              "w": 16,
+              "h": 28,
+              "visible": true,
+              "radio": 10
+            }
+          ]
+        },
+        "reverso": {
+          "elementos": [
+            {
+              "id": "cl_r_barra",
+              "tipo": "barra",
+              "x": 0,
+              "y": 0,
+              "w": 100,
+              "h": 3,
+              "visible": true,
+              "color": "secundario",
+              "radio": 0
+            },
+            {
+              "id": "cl_r_club",
+              "tipo": "texto",
+              "x": 5,
+              "y": 8,
+              "w": 60,
+              "h": 8,
+              "visible": true,
+              "campo": "club",
+              "tamano": 5.4,
+              "color": "claro",
+              "negrita": true
+            },
+            {
+              "id": "cl_r_titulo",
+              "tipo": "texto",
+              "x": 60,
+              "y": 9,
+              "w": 35,
+              "h": 6,
+              "visible": true,
+              "campo": "titulo",
+              "tamano": 3,
+              "color": "secundario",
+              "negrita": true,
+              "alineacion": "right"
+            },
+            {
+              "id": "cl_r_lab",
+              "tipo": "texto",
+              "x": 5,
+              "y": 19,
+              "w": 40,
+              "h": 5,
+              "visible": true,
+              "texto": "REGLAMENTO",
+              "tamano": 3.2,
+              "color": "secundario",
+              "negrita": true
+            },
+            {
+              "id": "cl_r_reg",
+              "tipo": "texto",
+              "x": 5,
+              "y": 25,
+              "w": 60,
+              "h": 54,
+              "visible": true,
+              "campo": "reglamento",
+              "tamano": 2.9,
+              "color": "claro",
+              "negrita": false
+            },
+            {
+              "id": "cl_r_pie",
+              "tipo": "texto",
+              "x": 5,
+              "y": 85,
+              "w": 60,
+              "h": 5,
+              "visible": true,
+              "campo": "pie",
+              "tamano": 2.9,
+              "color": "tenue",
+              "cursiva": true
+            },
+            {
+              "id": "cl_r_qr",
+              "tipo": "qr",
+              "x": 70,
+              "y": 24,
+              "w": 15,
+              "h": 27,
+              "visible": true,
+              "radio": 8
+            },
+            {
+              "id": "cl_r_firma",
+              "tipo": "barra",
+              "x": 72,
+              "y": 75,
+              "w": 18,
+              "h": 0.5,
+              "visible": true,
+              "color": "tenue",
+              "radio": 0
+            },
+            {
+              "id": "cl_r_firma_txt",
+              "tipo": "texto",
+              "x": 68,
+              "y": 77,
+              "w": 26,
+              "h": 4,
+              "visible": true,
+              "texto": "FIRMA DEL SOCIO",
+              "tamano": 2.3,
+              "color": "tenue",
+              "alineacion": "center",
+              "negrita": false
+            },
+            {
+              "id": "cl_r_num",
+              "tipo": "texto",
+              "x": 5,
+              "y": 92,
+              "w": 90,
+              "h": 4.5,
+              "visible": true,
+              "campo": "numeroSocio",
+              "tamano": 2.5,
+              "color": "tenue",
+              "alineacion": "center"
+            }
+          ]
+        }
+      }
+    },
+    "zoom": 100
+  },
+  "clubes": [
+    "Maipu Padel",
+    "Club Central",
+    "Padel Norte"
+  ],
+  "torneos": [
+    {
+      "id": "torneo_1_1795965933",
+      "nombre": "Encuentro Damas",
+      "activo": true,
+      "formato": "liga",
+      "zonas": [],
+      "bracket": null,
+      "configuracion": {
+        "sistema_puntos": "3_0",
+        "mostrar_fotos": true,
+        "mostrar_fotos_encuentro": false,
+        "modo_visor": "rotacion",
+        "segundos_diapositiva": 6,
+        "colores": {
+          "primario": "#0044ff",
+          "secundario": "#16a718"
+        },
+        "sponsors": [
+          "Maipu Padel",
+          "Padel Pro Shop",
+          "Café Aroma"
+        ],
+        "byes_modo": "cabezas_serie",
+        "tercer_puesto": false,
+        "tanteador_url": "http://localhost:8000"
+      },
+      "logo": null,
+      "jugadores": [
+        {
+          "id": "jug_1",
+          "nombre": "Gaby",
+          "apellido": "",
+          "categoria": "4ta",
+          "genero": "Dama",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0101",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0001",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_2",
+          "nombre": "Caro",
+          "apellido": "",
+          "categoria": "4ta",
+          "genero": "Dama",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "11 5555-0102",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0002",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_3",
+          "nombre": "Thiara",
+          "apellido": "",
+          "categoria": "3ra",
+          "genero": "Dama",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0103",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0003",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_4",
+          "nombre": "Eli",
+          "apellido": "",
+          "categoria": "3ra",
+          "genero": "Dama",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0004",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_5",
+          "nombre": "Meli",
+          "apellido": "",
+          "categoria": "5ta",
+          "genero": "Dama",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0105",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0005",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_6",
+          "nombre": "Ori",
+          "apellido": "",
+          "categoria": "5ta",
+          "genero": "Dama",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "11 5555-0106",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0006",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_7",
+          "nombre": "Caty",
+          "apellido": "",
+          "categoria": "4ta",
+          "genero": "Dama",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0107",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0007",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_8",
+          "nombre": "Mariana",
+          "apellido": "",
+          "categoria": "4ta",
+          "genero": "Dama",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0008",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_9",
+          "nombre": "Yami",
+          "apellido": "",
+          "categoria": "3ra",
+          "genero": "Dama",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0109",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0009",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_10",
+          "nombre": "Ruth",
+          "apellido": "",
+          "categoria": "3ra",
+          "genero": "Dama",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "11 5555-0110",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0010",
+          "carnetNotas": "",
+          "pin": "1234"
+        }
+      ],
+      "parejas": [
+        {
+          "id": "pareja_1",
+          "jugador1": "Gaby",
+          "jugador2": "Caro",
+          "nombre": "Gaby / Caro",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_2",
+          "jugador1": "Thiara",
+          "jugador2": "Eli",
+          "nombre": "Thiara / Eli",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_3",
+          "jugador1": "Meli",
+          "jugador2": "Ori",
+          "nombre": "Meli / Ori",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_4",
+          "jugador1": "Caty",
+          "jugador2": "Mariana",
+          "nombre": "Caty / Mariana",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_5",
+          "jugador1": "Yami",
+          "jugador2": "Ruth",
+          "nombre": "Yami / Ruth",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        }
+      ],
+      "partidos": [
+        {
+          "id": "partido_1",
+          "pareja_a": "pareja_1",
+          "pareja_b": "pareja_2",
+          "horario": "2026-11-29T16:30",
+          "cancha": "Maipu Padel",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 4,
+              "games_b": 1
+            }
+          ],
+          "ganador": "pareja_1",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_2",
+          "pareja_a": "pareja_1",
+          "pareja_b": "pareja_3",
+          "horario": "2026-11-29T17:20",
+          "cancha": "Maipu Padel",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 4,
+              "games_b": 1
+            }
+          ],
+          "ganador": "pareja_1",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_3",
+          "pareja_a": "pareja_1",
+          "pareja_b": "pareja_4",
+          "horario": "2026-11-29T18:10",
+          "cancha": "Cancha 1",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 4,
+              "games_b": 1
+            }
+          ],
+          "ganador": "pareja_1",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_4",
+          "pareja_a": "pareja_1",
+          "pareja_b": "pareja_5",
+          "horario": "2026-11-29T19:00",
+          "cancha": "Cancha 1",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 2,
+              "games_b": 4
+            }
+          ],
+          "ganador": "pareja_5",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_5",
+          "pareja_a": "pareja_2",
+          "pareja_b": "pareja_3",
+          "horario": "2026-11-29T16:57",
+          "cancha": "Maipu Padel",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 4,
+              "games_b": 1
+            }
+          ],
+          "ganador": "pareja_2",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_6",
+          "pareja_a": "pareja_2",
+          "pareja_b": "pareja_4",
+          "horario": "2026-11-29T17:50",
+          "cancha": "Maipu Padel",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 4,
+              "games_b": 2
+            }
+          ],
+          "ganador": "pareja_2",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_7",
+          "pareja_a": "pareja_2",
+          "pareja_b": "pareja_5",
+          "horario": "2026-11-29T19:40",
+          "cancha": "Maipu Padel",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 2,
+              "games_b": 4
+            }
+          ],
+          "ganador": "pareja_5",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_8",
+          "pareja_a": "pareja_3",
+          "pareja_b": "pareja_4",
+          "horario": "2026-11-29T19:10",
+          "cancha": "Maipu Padel",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 0,
+              "games_b": 4
+            }
+          ],
+          "ganador": "pareja_4",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_9",
+          "pareja_a": "pareja_3",
+          "pareja_b": "pareja_5",
+          "horario": "2026-11-29T18:20",
+          "cancha": "Cancha 1",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 2,
+              "games_b": 4
+            }
+          ],
+          "ganador": "pareja_5",
+          "estado": "finalizado",
+          "fase": "liga"
+        },
+        {
+          "id": "partido_10",
+          "pareja_a": "pareja_4",
+          "pareja_b": "pareja_5",
+          "horario": "2026-11-29T20:30",
+          "cancha": "Cancha 1",
+          "mejor_de": 1,
+          "sets": [
+            {
+              "set": 1,
+              "games_a": 0,
+              "games_b": 0
+            }
+          ],
+          "ganador": null,
+          "estado": "en_juego",
+          "fase": "liga"
+        }
+      ],
+      "fotos_encuentro": [],
+      "amistosos": [
+        {
+          "id": "am_1",
+          "titulo": "Amistoso sábado",
+          "fecha": "2026-12-05T18:00",
+          "cancha": "Cancha 2",
+          "jugadores": [
+            "Gaby",
+            "Thiara",
+            "Caty",
+            "Yami"
+          ],
+          "estado": "confirmado"
+        },
+        {
+          "id": "am_2",
+          "titulo": "Práctica mixta",
+          "fecha": "2026-12-06T11:00",
+          "cancha": "Cancha 1",
+          "jugadores": [
+            "Lucas",
+            "Agus",
+            "Santi",
+            "Sofi"
+          ],
+          "estado": "pendiente"
+        }
+      ],
+      "agenda": {
+        "canchas": [
+          {
+            "nombre": "Cancha 1",
+            "duracion": 60
+          },
+          {
+            "nombre": "Cancha 2",
+            "duracion": 60
+          },
+          {
+            "nombre": "Cancha 3",
+            "duracion": 60
+          }
+        ],
+        "dias": [
+          {
+            "fecha": "2026-11-29",
+            "inicio": "15:00",
+            "fin": "22:00"
+          }
+        ],
+        "eventos": [],
+        "bloqueos": [],
+        "notas": {},
+        "paso": 60
+      }
+    },
+    {
+      "id": "torneo_mixto_2",
+      "nombre": "Mixto Verano 2026",
+      "activo": false,
+      "formato": "eliminatoria",
+      "zonas": [],
+      "bracket": null,
+      "configuracion": {
+        "sistema_puntos": "3_1",
+        "mostrar_fotos": true,
+        "mostrar_fotos_encuentro": true,
+        "modo_visor": "rotacion",
+        "segundos_diapositiva": 8,
+        "colores": {
+          "primario": "#1e3a8a",
+          "secundario": "#fbbf24"
+        },
+        "sponsors": [
+          "Club Central"
+        ],
+        "byes_modo": "cabezas_serie",
+        "tercer_puesto": true,
+        "tanteador_url": "http://localhost:8000"
+      },
+      "logo": null,
+      "jugadores": [
+        {
+          "id": "jug_11",
+          "nombre": "Lucas",
+          "apellido": "Maru",
+          "categoria": "3ra",
+          "genero": "Caballero",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0201",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0011",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_12",
+          "nombre": "Santi",
+          "apellido": "Pérez",
+          "categoria": "3ra",
+          "genero": "Caballero",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "11 5555-0202",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0012",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_15",
+          "nombre": "Agus",
+          "apellido": "Fernández",
+          "categoria": "2da",
+          "genero": "Dama",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0205",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0015",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_16",
+          "nombre": "Sofi",
+          "apellido": "Luna",
+          "categoria": "2da",
+          "genero": "Dama",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "11 5555-0206",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0016",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_13",
+          "nombre": "Martín",
+          "apellido": "Gómez",
+          "categoria": "4ta",
+          "genero": "Caballero",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0203",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0013",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_14",
+          "nombre": "Julián",
+          "apellido": "Ríos",
+          "categoria": "4ta",
+          "genero": "Caballero",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0014",
+          "carnetNotas": "",
+          "pin": "1234"
+        }
+      ],
+      "parejas": [
+        {
+          "id": "pareja_m1",
+          "jugador1": "Lucas",
+          "jugador2": "Agus",
+          "nombre": "Lucas Maru / Agus Fernández",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_m2",
+          "jugador1": "Santi",
+          "jugador2": "Sofi",
+          "nombre": "Santi Pérez / Sofi Luna",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_m3",
+          "jugador1": "Martín",
+          "jugador2": "Julián",
+          "nombre": "Martín Gómez / Julián Ríos",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        }
+      ],
+      "partidos": [],
+      "fotos_encuentro": [],
+      "amistosos": [],
+      "agenda": {
+        "canchas": [
+          {
+            "nombre": "Cancha 1",
+            "duracion": 60
+          },
+          {
+            "nombre": "Cancha 2",
+            "duracion": 60
+          },
+          {
+            "nombre": "Cancha 3",
+            "duracion": 60
+          }
+        ],
+        "dias": [
+          {
+            "fecha": "2026-12-29",
+            "inicio": "09:00",
+            "fin": "23:00"
+          }
+        ],
+        "eventos": [],
+        "bloqueos": [],
+        "notas": {},
+        "paso": 60
+      }
+    },
+    {
+      "id": "torneo_cab_3",
+      "nombre": "Liga Caballeros 2026",
+      "activo": false,
+      "formato": "zonas",
+      "zonas": [
+        {
+          "id": "zona_a",
+          "nombre": "Zona A",
+          "parejas": [
+            "pareja_c1",
+            "pareja_c2"
+          ]
+        },
+        {
+          "id": "zona_b",
+          "nombre": "Zona B",
+          "parejas": [
+            "pareja_c3"
+          ]
+        }
+      ],
+      "bracket": null,
+      "configuracion": {
+        "sistema_puntos": "2_1",
+        "mostrar_fotos": true,
+        "mostrar_fotos_encuentro": false,
+        "modo_visor": "rotacion",
+        "segundos_diapositiva": 10,
+        "colores": {
+          "primario": "#0f766e",
+          "secundario": "#fbbf24"
+        },
+        "sponsors": [],
+        "byes_modo": "cabezas_serie",
+        "tercer_puesto": false,
+        "tanteador_url": "http://localhost:8000"
+      },
+      "logo": null,
+      "jugadores": [
+        {
+          "id": "jug_11",
+          "nombre": "Lucas",
+          "apellido": "Maru",
+          "categoria": "3ra",
+          "genero": "Caballero",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0201",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0011",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_12",
+          "nombre": "Santi",
+          "apellido": "Pérez",
+          "categoria": "3ra",
+          "genero": "Caballero",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "11 5555-0202",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0012",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_13",
+          "nombre": "Martín",
+          "apellido": "Gómez",
+          "categoria": "4ta",
+          "genero": "Caballero",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0203",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0013",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_14",
+          "nombre": "Julián",
+          "apellido": "Ríos",
+          "categoria": "4ta",
+          "genero": "Caballero",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0014",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_17",
+          "nombre": "Pablo",
+          "apellido": "Díaz",
+          "categoria": "5ta",
+          "genero": "Caballero",
+          "posicion": "Drive",
+          "foto": null,
+          "telefono": "11 5555-0207",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0017",
+          "carnetNotas": "",
+          "pin": "1234"
+        },
+        {
+          "id": "jug_18",
+          "nombre": "Nico",
+          "apellido": "Sosa",
+          "categoria": "5ta",
+          "genero": "Caballero",
+          "posicion": "Revés",
+          "foto": null,
+          "telefono": "",
+          "apodo": "",
+          "usarApodo": false,
+          "notas": "",
+          "historialCategorias": [],
+          "numeroSocio": "0018",
+          "carnetNotas": "",
+          "pin": "1234"
+        }
+      ],
+      "parejas": [
+        {
+          "id": "pareja_c1",
+          "jugador1": "Lucas",
+          "jugador2": "Santi",
+          "nombre": "Lucas Maru / Santi Pérez",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_c2",
+          "jugador1": "Martín",
+          "jugador2": "Julián",
+          "nombre": "Martín Gómez / Julián Ríos",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        },
+        {
+          "id": "pareja_c3",
+          "jugador1": "Pablo",
+          "jugador2": "Nico",
+          "nombre": "Pablo Díaz / Nico Sosa",
+          "puntos": 0,
+          "pj": 0,
+          "pg": 0,
+          "pp": 0,
+          "sets_favor": 0,
+          "sets_contra": 0,
+          "games_favor": 0,
+          "games_contra": 0,
+          "racha": 0
+        }
+      ],
+      "partidos": [],
+      "fotos_encuentro": [],
+      "amistosos": [],
+      "agenda": {
+        "canchas": [
+          {
+            "nombre": "Cancha 1",
+            "duracion": 60
+          },
+          {
+            "nombre": "Cancha 2",
+            "duracion": 60
+          },
+          {
+            "nombre": "Cancha 3",
+            "duracion": 60
+          }
+        ],
+        "dias": [
+          {
+            "fecha": "2026-12-29",
+            "inicio": "09:00",
+            "fin": "23:00"
+          }
+        ],
+        "eventos": [],
+        "bloqueos": [],
+        "notas": {},
+        "paso": 60
+      }
+    }
+  ],
+  "jugadores_catalogo": [
+    {
+      "id": "jug_1",
+      "nombre": "Gaby",
+      "apellido": "",
+      "categoria": "4ta",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0101",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0001",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_2",
+      "nombre": "Caro",
+      "apellido": "",
+      "categoria": "4ta",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "11 5555-0102",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0002",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_3",
+      "nombre": "Thiara",
+      "apellido": "",
+      "categoria": "3ra",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0103",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0003",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_4",
+      "nombre": "Eli",
+      "apellido": "",
+      "categoria": "3ra",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0004",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_5",
+      "nombre": "Meli",
+      "apellido": "",
+      "categoria": "5ta",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0105",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0005",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_6",
+      "nombre": "Ori",
+      "apellido": "",
+      "categoria": "5ta",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "11 5555-0106",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0006",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_7",
+      "nombre": "Caty",
+      "apellido": "",
+      "categoria": "4ta",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0107",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0007",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_8",
+      "nombre": "Mariana",
+      "apellido": "",
+      "categoria": "4ta",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0008",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_9",
+      "nombre": "Yami",
+      "apellido": "",
+      "categoria": "3ra",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0109",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0009",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_10",
+      "nombre": "Ruth",
+      "apellido": "",
+      "categoria": "3ra",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "11 5555-0110",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0010",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_11",
+      "nombre": "Lucas",
+      "apellido": "Maru",
+      "categoria": "3ra",
+      "genero": "Caballero",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0201",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0011",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_12",
+      "nombre": "Santi",
+      "apellido": "Pérez",
+      "categoria": "3ra",
+      "genero": "Caballero",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "11 5555-0202",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0012",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_13",
+      "nombre": "Martín",
+      "apellido": "Gómez",
+      "categoria": "4ta",
+      "genero": "Caballero",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0203",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0013",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_14",
+      "nombre": "Julián",
+      "apellido": "Ríos",
+      "categoria": "4ta",
+      "genero": "Caballero",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0014",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_15",
+      "nombre": "Agus",
+      "apellido": "Fernández",
+      "categoria": "2da",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0205",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0015",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_16",
+      "nombre": "Sofi",
+      "apellido": "Luna",
+      "categoria": "2da",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "11 5555-0206",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0016",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_17",
+      "nombre": "Pablo",
+      "apellido": "Díaz",
+      "categoria": "5ta",
+      "genero": "Caballero",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0207",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0017",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_18",
+      "nombre": "Nico",
+      "apellido": "Sosa",
+      "categoria": "5ta",
+      "genero": "Caballero",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0018",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_19",
+      "nombre": "Vale",
+      "apellido": "Torres",
+      "categoria": "4ta",
+      "genero": "Dama",
+      "posicion": "Drive",
+      "foto": null,
+      "telefono": "11 5555-0209",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0019",
+      "carnetNotas": "",
+      "pin": "1234"
+    },
+    {
+      "id": "jug_20",
+      "nombre": "Lau",
+      "apellido": "Méndez",
+      "categoria": "4ta",
+      "genero": "Dama",
+      "posicion": "Revés",
+      "foto": null,
+      "telefono": "11 5555-0210",
+      "apodo": "",
+      "usarApodo": false,
+      "notas": "",
+      "historialCategorias": [],
+      "numeroSocio": "0020",
+      "carnetNotas": "",
+      "pin": "1234"
+    }
+  ],
+  "estadisticas": {},
+  "ajustes_ranking": [],
+  "desafios": [
+    {
+      "id": "desafio_demo_1",
+      "fecha": "2026-11-29",
+      "hora": "20:30",
+      "cancha": "Cancha 1",
+      "nivel": "4ta",
+      "modo": "parejas",
+      "parejaA": "Caty / Mariana",
+      "parejaB": "Yami / Ruth",
+      "jugadoresA": [
+        "Caty",
+        "Mariana"
+      ],
+      "jugadoresB": [
+        "Yami",
+        "Ruth"
+      ],
+      "estado": "en_juego",
+      "sets": [
+        {
+          "set": 1,
+          "games_a": 3,
+          "games_b": 2
+        }
+      ],
+      "ganador": null,
+      "mostrarTV": true,
+      "invertido": false,
+      "tanteadorEstado": "simulado",
+      "tanteadorMensaje": "Desafío en vivo en Cancha 1.",
+      "ultimoEnvio": "2026-11-29T20:30:00.000Z"
+    },
+    {
+      "id": "desafio_demo_2",
+      "fecha": "2026-11-29",
+      "hora": "18:10",
+      "cancha": "Maipu Padel",
+      "nivel": "Libre",
+      "modo": "individuales",
+      "parejaA": "Gaby / Caro",
+      "parejaB": "Thiara / Eli",
+      "jugadoresA": [
+        "Gaby",
+        "Caro"
+      ],
+      "jugadoresB": [
+        "Thiara",
+        "Eli"
+      ],
+      "estado": "finalizado",
+      "sets": [
+        {
+          "set": 1,
+          "games_a": 4,
+          "games_b": 1
+        }
+      ],
+      "ganador": "Gaby / Caro",
+      "mostrarTV": false,
+      "invertido": false,
+      "tanteadorEstado": "simulado",
+      "tanteadorMensaje": "Marcador final guardado.",
+      "ultimoEnvio": "2026-11-29T18:10:00.000Z"
+    }
+  ],
+  "grupos": [
+    {
+      "id": "grupo_picantes",
+      "nombre": "Picantes",
+      "miembros": [
+        "jug_11",
+        "jug_13",
+        "jug_14",
+        "jug_17"
+      ],
+      "creado": "2026-11-01T00:00:00.000Z"
+    }
+  ],
+  "productos": [
+    {
+      "id": "prod_grip",
+      "nombre": "Grip (unidad)",
+      "precio": 2000
+    },
+    {
+      "id": "prod_pelotas",
+      "nombre": "Tubo de pelotas",
+      "precio": 5000
+    },
+    {
+      "id": "prod_pala",
+      "nombre": "Alquiler de pala",
+      "precio": 3000
+    },
+    {
+      "id": "prod_cancha",
+      "nombre": "Hora de cancha (extra)",
+      "precio": 10000
+    }
+  ],
+  "movimientos_grupos": [
+    {
+      "id": "mov_picantes_1",
+      "grupoId": "grupo_picantes",
+      "jugadorId": "jug_11",
+      "fecha": "2026-11-29",
+      "concepto": "Grip (unidad)",
+      "productoId": "prod_grip",
+      "cantidad": 2,
+      "precioUnitario": 2000,
+      "total": 4000,
+      "estado": "pendiente",
+      "pagos": []
+    },
+    {
+      "id": "mov_picantes_2",
+      "grupoId": "grupo_picantes",
+      "jugadorId": "jug_13",
+      "fecha": "2026-11-29",
+      "concepto": "Tubo de pelotas",
+      "productoId": "prod_pelotas",
+      "cantidad": 1,
+      "precioUnitario": 5000,
+      "total": 5000,
+      "estado": "pendiente",
+      "pagos": []
+    },
+    {
+      "id": "mov_picantes_3",
+      "grupoId": "grupo_picantes",
+      "jugadorId": "jug_13",
+      "fecha": "2026-11-29",
+      "concepto": "Alquiler de pala",
+      "productoId": "prod_pala",
+      "cantidad": 1,
+      "precioUnitario": 3000,
+      "total": 3000,
+      "estado": "pendiente",
+      "pagos": []
+    }
+  ],
+  "canjes_config": {
+    "puntosPorPartido": 10,
+    "puntosPorVictoria": 25,
+    "catalogo": [
+      {
+        "id": "rew_turno",
+        "nombre": "Turno de cancha (1 hora)",
+        "descripcion": "Una hora de cancha gratis para reservar cuando quieras.",
+        "costo": 300,
+        "tipo": "turno",
+        "activo": true
+      },
+      {
+        "id": "rew_desc50",
+        "nombre": "Descuento 50% en un turno",
+        "descripcion": "Mitad de precio en el próximo turno.",
+        "costo": 150,
+        "tipo": "descuento",
+        "activo": true
+      },
+      {
+        "id": "rew_grip",
+        "nombre": "Grip de regalo",
+        "descripcion": "Un grip nuevo colocado en tu pala.",
+        "costo": 80,
+        "tipo": "producto",
+        "activo": true
+      },
+      {
+        "id": "rew_pelotas",
+        "nombre": "Tubo de pelotas",
+        "descripcion": "Un tubo de pelotas para tu partido.",
+        "costo": 200,
+        "tipo": "producto",
+        "activo": true
+      }
+    ],
+    "cargas": [],
+    "canjes": []
+  },
+  "carnet_plantillas": [],
+  "visor_config": {
+    "alcance": "activo",
+    "torneosSeleccionados": [
+      "torneo_1_1795965933"
+    ],
+    "diapositivas": [
+      "portada",
+      "tabla",
+      "resultados",
+      "proximos",
+      "parejas",
+      "cartelera",
+      "ranking"
+    ],
+    "categoriasRanking": [
+      "3ra",
+      "4ta"
+    ],
+    "generosRanking": [
+      "Caballero",
+      "Dama"
+    ],
+    "segundos": 8,
+    "mostrarFotos": true,
+    "mostrarSponsors": true,
+    "mostrarReloj": true,
+    "rotacionAutomatica": true,
+    "mostrarEnVivo": true,
+    "fondos": {},
+    "animacion": "deslizar",
+    "animacionPelea": "clasica",
+    "cartelera": [
+      {
+        "id": "cartel_demo_1",
+        "tipo": "promo",
+        "titulo": "2x1 en turnos de día",
+        "texto": "De lunes a viernes de 9 a 17 h. Consultá disponibilidad en recepción.",
+        "imagen": null,
+        "video": null,
+        "activo": true
+      },
+      {
+        "id": "cartel_demo_2",
+        "tipo": "aviso",
+        "titulo": "Americano del viernes",
+        "texto": "Inscripciones abiertas en recepción. Cupo limitado a 16 jugadores.",
+        "imagen": null,
+        "video": null,
+        "activo": true
+      },
+      {
+        "id": "cartel_demo_3",
+        "tipo": "sponsor",
+        "titulo": "Padel Store",
+        "texto": "Sponsor oficial del club · 10% de descuento presentando el carnet.",
+        "imagen": null,
+        "video": null,
+        "activo": true
+      }
+    ],
+    "videos": []
+  },
+  "reservas": [
+    {
+      "id": "res_demo_1",
+      "fecha": "2026-12-28",
+      "inicio": "18:00",
+      "fin": "19:00",
+      "cancha": "Cancha 1",
+      "tipo": "suelto",
+      "jugadores": [
+        "Pablo Díaz",
+        "Nico Sosa"
+      ],
+      "estado": "jugada",
+      "monto": 12000,
+      "senia": 0,
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "res_demo_2",
+      "fecha": "2026-12-29",
+      "inicio": "18:00",
+      "fin": "19:00",
+      "cancha": "Cancha 1",
+      "tipo": "suelto",
+      "jugadores": [
+        "Gaby",
+        "Caro"
+      ],
+      "telefono": "11 5555-0101",
+      "estado": "confirmada",
+      "monto": 12000,
+      "senia": 4000,
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "res_demo_3",
+      "fecha": "2026-12-29",
+      "inicio": "19:00",
+      "fin": "20:00",
+      "cancha": "Cancha 2",
+      "tipo": "suelto",
+      "jugadores": [
+        "Lucas Maru",
+        "Santi Pérez"
+      ],
+      "estado": "pendiente",
+      "monto": 12000
+    },
+    {
+      "id": "res_demo_4",
+      "fecha": "2026-12-29",
+      "inicio": "20:00",
+      "fin": "21:00",
+      "cancha": "Cancha 1",
+      "tipo": "suelto",
+      "jugadores": [
+        "Caty",
+        "Mariana"
+      ],
+      "estado": "confirmada",
+      "monto": 12000,
+      "senia": 4000,
+      "metodo": "Mercado Pago"
+    },
+    {
+      "id": "res_demo_5",
+      "fecha": "2026-12-30",
+      "inicio": "18:00",
+      "fin": "19:00",
+      "cancha": "Cancha 1",
+      "tipo": "fijo",
+      "jugadores": [
+        "Thiara",
+        "Eli"
+      ],
+      "estado": "confirmada",
+      "monto": 12000,
+      "fijoId": "fijo_demo_1"
+    },
+    {
+      "id": "res_demo_6",
+      "fecha": "2026-12-31",
+      "inicio": "19:00",
+      "fin": "20:00",
+      "cancha": "Cancha 3",
+      "tipo": "suelto",
+      "jugadores": [
+        "Meli",
+        "Ori"
+      ],
+      "estado": "pendiente",
+      "monto": 12000
+    },
+    {
+      "id": "res_demo_7",
+      "fecha": "2026-12-30",
+      "inicio": "20:00",
+      "fin": "21:00",
+      "cancha": "Cancha 2",
+      "tipo": "suelto",
+      "jugadores": [
+        "Yami",
+        "Ruth"
+      ],
+      "estado": "confirmada",
+      "monto": 12000,
+      "senia": 0
+    }
+  ],
+  "turnos_fijos": [
+    {
+      "id": "fijo_demo_1",
+      "dia": 3,
+      "inicio": "18:00",
+      "fin": "19:00",
+      "cancha": "Cancha 1",
+      "jugadores": [
+        "Thiara",
+        "Eli"
+      ],
+      "activo": true,
+      "nota": "Turno fijo semanal de las chicas"
+    }
+  ],
+  "clases": [
+    {
+      "id": "clase_demo_1",
+      "nombre": "Escuelita 4ta",
+      "profesor": "Santi Pérez",
+      "profesorId": "profe_demo_1",
+      "nivel": "4ta",
+      "dia": 2,
+      "inicio": "18:00",
+      "fin": "19:00",
+      "cancha": "Cancha 2",
+      "cupo": 4,
+      "precio": 12000,
+      "activo": true,
+      "notas": "Trabajo de pared y bandeja"
+    },
+    {
+      "id": "clase_demo_2",
+      "nombre": "Damas iniciación",
+      "profesor": "Agus Fernández",
+      "profesorId": "profe_demo_2",
+      "nivel": "Iniciación",
+      "dia": 4,
+      "inicio": "19:00",
+      "fin": "20:00",
+      "cancha": "Cancha 3",
+      "cupo": 6,
+      "precio": 10000,
+      "activo": true
+    },
+    {
+      "id": "clase_demo_3",
+      "nombre": "Particulares 5ta/6ta",
+      "profesor": "Martín Gómez",
+      "profesorId": "profe_demo_3",
+      "nivel": "5ta",
+      "dia": 6,
+      "inicio": "10:00",
+      "fin": "11:00",
+      "cancha": "Cancha 1",
+      "cupo": 2,
+      "precio": 14000,
+      "activo": true
+    }
+  ],
+  "clase_alumnos": [
+    {
+      "id": "ca_demo_1",
+      "claseId": "clase_demo_1",
+      "jugadorId": "jug_1",
+      "desde": "2026-12-09"
+    },
+    {
+      "id": "ca_demo_2",
+      "claseId": "clase_demo_1",
+      "jugadorId": "jug_2",
+      "desde": "2026-12-09"
+    },
+    {
+      "id": "ca_demo_3",
+      "claseId": "clase_demo_1",
+      "jugadorId": "jug_5",
+      "desde": "2026-12-17"
+    },
+    {
+      "id": "ca_demo_4",
+      "claseId": "clase_demo_1",
+      "jugadorId": "jug_6",
+      "desde": "2026-12-17"
+    },
+    {
+      "id": "ca_demo_5",
+      "claseId": "clase_demo_2",
+      "jugadorId": "jug_7",
+      "desde": "2026-12-21"
+    },
+    {
+      "id": "ca_demo_6",
+      "claseId": "clase_demo_2",
+      "jugadorId": "jug_8",
+      "desde": "2026-12-21"
+    },
+    {
+      "id": "ca_demo_7",
+      "claseId": "clase_demo_2",
+      "jugadorId": "jug_9",
+      "desde": "2026-12-21"
+    },
+    {
+      "id": "ca_demo_8",
+      "claseId": "clase_demo_2",
+      "jugadorId": "jug_10",
+      "desde": "2026-12-21"
+    }
+  ],
+  "clase_pagos": [
+    {
+      "id": "pc_demo_1",
+      "claseId": "clase_demo_1",
+      "jugadorId": "jug_1",
+      "mes": "2026-12",
+      "monto": 12000,
+      "fecha": "2026-12-29T03:14:34.850Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "pc_demo_2",
+      "claseId": "clase_demo_2",
+      "jugadorId": "jug_7",
+      "mes": "2026-12",
+      "monto": 10000,
+      "fecha": "2026-12-29T03:14:34.850Z",
+      "metodo": "Transferencia"
+    }
+  ],
+  "profesores": [
+    {
+      "id": "profe_demo_1",
+      "nombre": "Santi Pérez",
+      "telefono": "11 5555-0111",
+      "niveles": [
+        "4ta",
+        "3ra",
+        "Libre"
+      ],
+      "precioHora": 18000,
+      "porcentaje": 55,
+      "activo": true,
+      "notas": "Disponible martes y jueves a la tarde"
+    },
+    {
+      "id": "profe_demo_2",
+      "nombre": "Agus Fernández",
+      "telefono": "11 5555-0122",
+      "niveles": [
+        "Iniciación",
+        "8va",
+        "7ma",
+        "Damas"
+      ],
+      "precioHora": 15000,
+      "porcentaje": 50,
+      "activo": true,
+      "notas": "Escuelita de damas y menores"
+    },
+    {
+      "id": "profe_demo_3",
+      "nombre": "Martín Gómez",
+      "telefono": "",
+      "niveles": [
+        "6ta",
+        "5ta"
+      ],
+      "precioHora": 14000,
+      "porcentaje": 50,
+      "activo": true,
+      "notas": "Clases particulares a coordinar"
+    }
+  ],
+  "caja": [
+    {
+      "id": "caja_demo_1",
+      "fecha": "2026-12-29",
+      "tipo": "ingreso",
+      "concepto": "Seña turno Cancha 1 18:00",
+      "categoria": "Turnos",
+      "monto": 4000,
+      "metodo": "Efectivo",
+      "origen": "reserva",
+      "ref": "res_demo_2"
+    },
+    {
+      "id": "caja_demo_2",
+      "fecha": "2026-12-29",
+      "tipo": "ingreso",
+      "concepto": "Seña turno Cancha 1 20:00",
+      "categoria": "Turnos",
+      "monto": 4000,
+      "metodo": "Mercado Pago",
+      "origen": "reserva",
+      "ref": "res_demo_4"
+    },
+    {
+      "id": "caja_demo_3",
+      "fecha": "2026-12-29",
+      "tipo": "ingreso",
+      "concepto": "Cuota clase Escuelita 4ta",
+      "categoria": "Clases",
+      "monto": 12000,
+      "metodo": "Efectivo",
+      "origen": "clase",
+      "ref": "pc_demo_1"
+    },
+    {
+      "id": "caja_demo_4",
+      "fecha": "2026-12-29",
+      "tipo": "ingreso",
+      "concepto": "Tubo de pelotas x2 · Lucas Maru",
+      "categoria": "Stock",
+      "monto": 10000,
+      "metodo": "Efectivo",
+      "origen": "stock",
+      "ref": "stock_demo_pelotas"
+    },
+    {
+      "id": "caja_demo_5",
+      "fecha": "2026-12-28",
+      "tipo": "ingreso",
+      "concepto": "Turno Cancha 1 18:00",
+      "categoria": "Turnos",
+      "monto": 12000,
+      "metodo": "Efectivo",
+      "origen": "reserva",
+      "ref": "res_demo_1"
+    },
+    {
+      "id": "caja_demo_6",
+      "fecha": "2026-12-28",
+      "tipo": "egreso",
+      "concepto": "Luz y agua del club",
+      "categoria": "Servicios",
+      "monto": 28000,
+      "metodo": "Transferencia",
+      "origen": "manual"
+    },
+    {
+      "id": "caja_demo_7",
+      "fecha": "2026-12-31",
+      "tipo": "egreso",
+      "concepto": "Sueldos profesores",
+      "categoria": "Sueldos",
+      "monto": 45000,
+      "metodo": "Transferencia",
+      "origen": "manual"
+    },
+    {
+      "id": "caja_demo_8",
+      "fecha": "2026-12-24",
+      "tipo": "ingreso",
+      "concepto": "Cuotas socios (mes anterior)",
+      "categoria": "Cuotas",
+      "monto": 150000,
+      "metodo": "Transferencia",
+      "origen": "manual"
+    },
+    {
+      "id": "caja_demo_9",
+      "fecha": "2026-12-21",
+      "tipo": "ingreso",
+      "concepto": "Inscripciones torneo",
+      "categoria": "Torneos",
+      "monto": 40000,
+      "metodo": "Efectivo",
+      "origen": "manual"
+    },
+    {
+      "id": "caja_demo_10",
+      "fecha": "2026-12-24",
+      "tipo": "egreso",
+      "concepto": "Compra de pelotas y grips",
+      "categoria": "Compras de stock",
+      "monto": 32000,
+      "metodo": "Efectivo",
+      "origen": "manual"
+    }
+  ],
+  "cierres_caja": [
+    {
+      "id": "cierre_demo_1",
+      "fecha": "2026-12-26",
+      "saldoInicial": 50000,
+      "ingresos": 30000,
+      "egresos": 10000,
+      "esperado": 70000,
+      "contado": 69500,
+      "diferencia": -500,
+      "notas": "Faltó vuelto de un turno",
+      "creado": "2026-12-29T03:14:34.850Z"
+    }
+  ],
+  "stock": [
+    {
+      "id": "stock_demo_pelotas",
+      "nombre": "Tubo de pelotas",
+      "categoria": "Pelotas",
+      "cantidad": 18,
+      "minimo": 6,
+      "precio": 5000,
+      "costo": 0,
+      "foto": "data:image/jpeg;base64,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",
+      "productoId": "prod_pelotas",
+      "activo": true
+    },
+    {
+      "id": "stock_demo_grip",
+      "nombre": "Grip (unidad)",
+      "categoria": "Accesorios",
+      "cantidad": 4,
+      "minimo": 5,
+      "precio": 2000,
+      "productoId": "prod_grip",
+      "activo": true
+    },
+    {
+      "id": "stock_demo_pala",
+      "nombre": "Alquiler de pala",
+      "categoria": "Alquileres",
+      "cantidad": 6,
+      "minimo": 2,
+      "precio": 3000,
+      "productoId": "prod_pala",
+      "activo": true
+    },
+    {
+      "id": "stock_demo_agua",
+      "nombre": "Agua mineral",
+      "categoria": "Bebidas",
+      "cantidad": 24,
+      "minimo": 12,
+      "precio": 1500,
+      "productoId": null,
+      "activo": true
+    },
+    {
+      "id": "stock_demo_pelota",
+      "nombre": "Pelota suelta",
+      "categoria": "Pelotas",
+      "cantidad": 3,
+      "minimo": 10,
+      "precio": 1200,
+      "productoId": null,
+      "activo": true
+    }
+  ],
+  "stock_movimientos": [
+    {
+      "id": "sm_demo_1",
+      "itemId": "stock_demo_pelotas",
+      "fecha": "2026-12-29T03:14:34.850Z",
+      "tipo": "venta",
+      "cantidad": 2,
+      "motivo": "Venta a Lucas Maru"
+    },
+    {
+      "id": "sm_demo_2",
+      "itemId": "stock_demo_grip",
+      "fecha": "2026-12-29T03:14:34.850Z",
+      "tipo": "canje",
+      "cantidad": 1,
+      "motivo": "Canje de puntos: Grip de regalo"
+    },
+    {
+      "id": "sm_demo_3",
+      "itemId": "stock_demo_agua",
+      "fecha": "2026-12-28T12:00:00.000Z",
+      "tipo": "venta",
+      "cantidad": 3,
+      "motivo": "Venta en cantina"
+    }
+  ],
+  "cuotas": [
+    {
+      "id": "cuota_2026-11_jug_1",
+      "jugadorId": "jug_1",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_1",
+      "jugadorId": "jug_1",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_2",
+      "jugadorId": "jug_2",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_2",
+      "jugadorId": "jug_2",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_3",
+      "jugadorId": "jug_3",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_3",
+      "jugadorId": "jug_3",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_4",
+      "jugadorId": "jug_4",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_4",
+      "jugadorId": "jug_4",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_5",
+      "jugadorId": "jug_5",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_5",
+      "jugadorId": "jug_5",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_6",
+      "jugadorId": "jug_6",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_6",
+      "jugadorId": "jug_6",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_7",
+      "jugadorId": "jug_7",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_7",
+      "jugadorId": "jug_7",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_8",
+      "jugadorId": "jug_8",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_8",
+      "jugadorId": "jug_8",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_9",
+      "jugadorId": "jug_9",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_9",
+      "jugadorId": "jug_9",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_10",
+      "jugadorId": "jug_10",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_10",
+      "jugadorId": "jug_10",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_11",
+      "jugadorId": "jug_11",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_11",
+      "jugadorId": "jug_11",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_12",
+      "jugadorId": "jug_12",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_12",
+      "jugadorId": "jug_12",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_13",
+      "jugadorId": "jug_13",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_13",
+      "jugadorId": "jug_13",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_14",
+      "jugadorId": "jug_14",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_14",
+      "jugadorId": "jug_14",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_15",
+      "jugadorId": "jug_15",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_15",
+      "jugadorId": "jug_15",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_16",
+      "jugadorId": "jug_16",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_16",
+      "jugadorId": "jug_16",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_17",
+      "jugadorId": "jug_17",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_17",
+      "jugadorId": "jug_17",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_18",
+      "jugadorId": "jug_18",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_18",
+      "jugadorId": "jug_18",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    },
+    {
+      "id": "cuota_2026-11_jug_19",
+      "jugadorId": "jug_19",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_19",
+      "jugadorId": "jug_19",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pagada",
+      "fechaPago": "2026-12-05T10:00:00.000Z",
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "cuota_2026-11_jug_20",
+      "jugadorId": "jug_20",
+      "mes": "2026-11",
+      "monto": 15000,
+      "vencimiento": "2026-11-10",
+      "estado": "pagada",
+      "fechaPago": "2026-11-08T10:00:00.000Z",
+      "metodo": "Transferencia"
+    },
+    {
+      "id": "cuota_2026-12_jug_20",
+      "jugadorId": "jug_20",
+      "mes": "2026-12",
+      "monto": 15000,
+      "vencimiento": "2026-12-10",
+      "estado": "pendiente"
+    }
+  ],
+  "cuotas_config": {
+    "monto": 15000,
+    "diaVencimiento": 10
+  },
+  "circuito": null,
+  "escalera": {
+    "orden": [
+      "jug_3",
+      "jug_1",
+      "jug_9",
+      "jug_5",
+      "jug_2",
+      "jug_7",
+      "jug_10"
+    ],
+    "maxSalto": 2,
+    "retos": [
+      {
+        "id": "reto_demo_1",
+        "retador": "jug_9",
+        "retado": "jug_1",
+        "fecha": "2026-12-28",
+        "estado": "pendiente"
+      }
+    ]
+  },
+  "escalera_parejas": {
+    "orden": [],
+    "maxSalto": 2,
+    "retos": []
+  },
+  "logros": [],
+  "jugadas_pizarron": [],
+  "cierres_torneo": [],
+  "inscripciones": [],
+  "americanos": [],
+  "canchas": [
+    {
+      "id": "cancha_cancha_1",
+      "nombre": "Cancha 1",
+      "duracion": 60,
+      "activa": true
+    },
+    {
+      "id": "cancha_cancha_2",
+      "nombre": "Cancha 2",
+      "duracion": 60,
+      "activa": true
+    },
+    {
+      "id": "cancha_cancha_3",
+      "nombre": "Cancha 3",
+      "duracion": 60,
+      "activa": true
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "ped_1798495952840_zae2u",
+      "codigo": "P-PKAF",
+      "creado": "2026-12-28T19:12:32",
+      "fecha": "2026-12-28",
+      "hora": "19:12",
+      "cancha": "Mostrador",
+      "esCancha": false,
+      "cliente": "Mostrador",
+      "items": [
+        {
+          "itemId": "stock_1798492632850_5g9t1",
+          "nombre": "tubo pelotas x2",
+          "precio": 10000,
+          "cantidad": 1
+        }
+      ],
+      "estado": "entregado",
+      "origen": "celular",
+      "total": 10000,
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-28T19:12:32"
+        }
+      ],
+      "cobrado": true,
+      "metodo": "Mercado Pago"
+    },
+    {
+      "id": "ped_1798492822347_6osfn",
+      "codigo": "P-9B63",
+      "creado": "2026-12-28T21:20:22.347Z",
+      "fecha": "2026-12-28",
+      "hora": "18:20",
+      "cancha": "Cancha 1",
+      "esCancha": true,
+      "cliente": "lucas",
+      "socioId": null,
+      "items": [
+        {
+          "itemId": "stock_1798492632850_5g9t1",
+          "nombre": "tubo pelotas x2",
+          "precio": 10000,
+          "cantidad": 1
+        }
+      ],
+      "notas": "pos",
+      "estado": "entregado",
+      "origen": "mostrador",
+      "total": 10000,
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-28T21:20:22.347Z"
+        },
+        {
+          "estado": "preparando",
+          "fecha": "2026-12-28T21:20:27.734Z"
+        },
+        {
+          "estado": "encamino",
+          "fecha": "2026-12-28T21:20:30.689Z"
+        },
+        {
+          "estado": "entregado",
+          "fecha": "2026-12-28T21:20:35.023Z"
+        }
+      ],
+      "cobrado": true,
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "ped_1798492657693_lsl0p",
+      "codigo": "P-5P6O",
+      "creado": "2026-12-28T18:17:37",
+      "fecha": "2026-12-28",
+      "hora": "18:17",
+      "cancha": "Mostrador",
+      "esCancha": false,
+      "cliente": "Mostrador",
+      "items": [
+        {
+          "itemId": "stock_1798492632850_5g9t1",
+          "nombre": "tubo pelotas x2",
+          "precio": 10000,
+          "cantidad": 1
+        }
+      ],
+      "notas": "si hay x3 mejor",
+      "estado": "entregado",
+      "origen": "celular",
+      "total": 10000,
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-28T18:17:37"
+        },
+        {
+          "estado": "preparando",
+          "fecha": "2026-12-28T21:18:24.588Z"
+        },
+        {
+          "estado": "encamino",
+          "fecha": "2026-12-28T21:18:26.729Z"
+        },
+        {
+          "estado": "entregado",
+          "fecha": "2026-12-28T21:18:30.822Z"
+        }
+      ],
+      "cobrado": true,
+      "metodo": "Efectivo"
+    },
+    {
+      "id": "ped_demo_1",
+      "creado": "2026-12-29T03:10:34.850Z",
+      "fecha": "2026-12-29",
+      "hora": "00:10",
+      "cancha": "Cancha 2",
+      "cliente": "Lucas Maru",
+      "telefono": "11 5555-0102",
+      "socioId": "jug_2",
+      "items": [
+        {
+          "itemId": "stock_demo_agua",
+          "nombre": "Agua mineral",
+          "precio": 1500,
+          "cantidad": 2
+        },
+        {
+          "itemId": "stock_demo_pelotas",
+          "nombre": "Tubo de pelotas",
+          "precio": 5000,
+          "cantidad": 1
+        }
+      ],
+      "notas": "Sin hielo, y traer el tubo abierto por favor",
+      "estado": "nuevo",
+      "origen": "celular",
+      "total": 8000,
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-29T03:10:34.850Z"
+        }
+      ]
+    },
+    {
+      "id": "ped_demo_2",
+      "creado": "2026-12-29T02:48:34.850Z",
+      "fecha": "2026-12-29",
+      "hora": "23:48",
+      "cancha": "Cancha 1",
+      "cliente": "Gaby, Caro",
+      "telefono": "11 5555-0101",
+      "items": [
+        {
+          "itemId": "stock_demo_grip",
+          "nombre": "Grip (unidad)",
+          "precio": 2000,
+          "cantidad": 2
+        }
+      ],
+      "estado": "encamino",
+      "origen": "mostrador",
+      "total": 4000,
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-29T02:48:34.850Z"
+        },
+        {
+          "estado": "encamino",
+          "fecha": "2026-12-29T02:54:34.850Z"
+        }
+      ]
+    },
+    {
+      "id": "ped_demo_3",
+      "creado": "2026-12-29T01:44:34.850Z",
+      "fecha": "2026-12-29",
+      "hora": "22:44",
+      "cancha": "Cancha 3",
+      "cliente": "Thiara, Eli",
+      "items": [
+        {
+          "itemId": "stock_demo_agua",
+          "nombre": "Agua mineral",
+          "precio": 1500,
+          "cantidad": 3
+        },
+        {
+          "itemId": "stock_demo_pala",
+          "nombre": "Alquiler de pala",
+          "precio": 3000,
+          "cantidad": 1
+        }
+      ],
+      "estado": "entregado",
+      "origen": "mostrador",
+      "total": 7500,
+      "cobrado": true,
+      "metodo": "Efectivo",
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-29T01:44:34.850Z"
+        },
+        {
+          "estado": "entregado",
+          "fecha": "2026-12-29T02:04:34.850Z"
+        }
+      ]
+    },
+    {
+      "id": "ped_demo_4",
+      "codigo": "P-MOS1",
+      "creado": "2026-12-29T03:05:34.850Z",
+      "fecha": "2026-12-29",
+      "hora": "00:05",
+      "cancha": "Mostrador",
+      "esCancha": false,
+      "cliente": "Juan (socio)",
+      "items": [
+        {
+          "itemId": "stock_demo_agua",
+          "nombre": "Agua mineral",
+          "precio": 1500,
+          "cantidad": 1
+        }
+      ],
+      "estado": "preparando",
+      "origen": "mostrador",
+      "total": 1500,
+      "historial": [
+        {
+          "estado": "nuevo",
+          "fecha": "2026-12-29T03:05:34.850Z"
+        },
+        {
+          "estado": "preparando",
+          "fecha": "2026-12-29T03:07:34.850Z"
+        }
+      ]
+    }
+  ],
+  "pedidos_config": {
+    "lugares": [
+      "Mostrador",
+      "Para llevar",
+      "Cantina"
+    ],
+    "recordatorio": 0,
+    "urlRed": "",
+    "sonido": {
+      "modo": "default",
+      "audio": null,
+      "nombre": ""
+    }
+  },
+  "sorteos": [],
+  "sorteo_en_vivo": null
+}

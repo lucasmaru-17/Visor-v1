@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html, body { background: #070b14; }
+html { overflow-x: clip; }
+body { font-family: var(--font-sans); overflow-x: clip; }
+
+/* ===== Responsive: ajustes para pantallas chicas ===== */
+@media (max-width: 640px) {
+  /* Tablas siempre desplazables horizontalmente, nunca rompen el layout */
+  table { min-width: 0; }
+  .overflow-x-auto { -webkit-overflow-scrolling: touch; }
+  /* Botones y campos táctiles un poco más grandes */
+  button, input, select, textarea { touch-action: manipulation; }
+}
+/* Evita que imágenes/videos se salgan del contenedor. Los íconos (svg) no: dentro de un botón flex se achicarían a cero. */
+img, video { max-width: 100%; }
+svg.lucide { flex-shrink: 0; }
+.font-display { font-family: var(--font-display); }
+.font-mono2 { font-family: var(--font-mono); }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #0b1220; }
+::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+@keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.animate-ticker { animation: ticker 28s linear infinite; }
+@keyframes fadeSlide { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fade-slide { animation: fadeSlide .5s ease both; }
+@keyframes pulseDot { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+.animate-pulse-dot { animation: pulseDot 1.6s ease infinite; }
+@keyframes marqueeGlow { 0%,100% { opacity: .9; } 50% { opacity: .5; } }
+
+/* ===== Visor TV · pantalla de pelea (partidos en juego) ===== */
+@keyframes mkSlideLeft { 0% { transform: translateX(-130%) skewX(-14deg); opacity: 0; } 60% { transform: translateX(5%) skewX(-14deg); opacity: 1; } 80% { transform: translateX(-2%) skewX(-4deg); } 100% { transform: translateX(0) skewX(0); opacity: 1; } }
+@keyframes mkSlideRight { 0% { transform: translateX(130%) skewX(14deg); opacity: 0; } 60% { transform: translateX(-5%) skewX(14deg); opacity: 1; } 80% { transform: translateX(2%) skewX(4deg); } 100% { transform: translateX(0) skewX(0); opacity: 1; } }
+@keyframes mkVs { 0% { transform: scale(4) rotate(-25deg); opacity: 0; filter: blur(10px); } 55% { transform: scale(.85) rotate(5deg); opacity: 1; filter: blur(0); } 75% { transform: scale(1.12) rotate(-2deg); } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+@keyframes mkFight { 0%, 45% { opacity: 0; transform: scale(.3) rotate(-8deg); } 58% { opacity: 1; transform: scale(1.2) rotate(2deg); } 78% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1.8); } }
+@keyframes mkFlash { 0% { opacity: .95; } 100% { opacity: 0; } }
+@keyframes mkShake { 0%, 100% { transform: translate(0, 0); } 15% { transform: translate(-8px, 4px); } 30% { transform: translate(7px, -5px); } 45% { transform: translate(-5px, 3px); } 60% { transform: translate(4px, -3px); } 75% { transform: translate(-2px, 2px); } }
+@keyframes mkFire { 0%, 100% { text-shadow: 0 0 18px #f97316, 0 0 40px #dc2626, 0 0 80px #7f1d1d; } 50% { text-shadow: 0 0 30px #facc15, 0 0 60px #f97316, 0 0 120px #dc2626; } }
+@keyframes mkBar { from { width: 0; } }
+@keyframes mkEmber { 0% { transform: translateY(0) scale(1); opacity: 0; } 10% { opacity: .9; } 100% { transform: translateY(-105vh) translateX(30px) scale(.2); opacity: 0; } }
+@keyframes mkScorePop { 0% { transform: scale(1.6); color: #facc15; } 100% { transform: scale(1); } }
+@keyframes mkGlow { 0%, 100% { opacity: .55; } 50% { opacity: .9; } }
+.mk-left { animation: mkSlideLeft .9s cubic-bezier(.2,.9,.25,1) both; }
+.mk-right { animation: mkSlideRight .9s cubic-bezier(.2,.9,.25,1) both; }
+.mk-vs { animation: mkVs 1s .55s cubic-bezier(.2,.9,.25,1) both, mkFire 1.6s 1.6s ease-in-out infinite; }
+.mk-fight { animation: mkFight 2.4s .9s ease-out both; }
+.mk-flash { animation: mkFlash .7s .55s ease-out both; }
+.mk-shake { animation: mkShake .45s 1.05s ease-in-out both; }
+.mk-bar { animation: mkBar 1.2s .4s ease-out both; }
+.mk-ember { animation: mkEmber linear infinite; }
+.mk-pop { animation: mkScorePop .6s ease-out both; }
+.mk-glow { animation: mkGlow 2.2s ease-in-out infinite; }
+
+.court-lines {
+  background-image:
+    linear-gradient(rgba(163,230,53,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(163,230,53,.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* ===== Impresión del carnet (solo se imprime la zona de carnet) ===== */
+.carnet-print-zone { display: none; }
+@media print {
+  body.print-carnet * { visibility: hidden; }
+  body.print-carnet .carnet-print-zone, body.print-carnet .carnet-print-zone * { visibility: visible; }
+  body.print-carnet .carnet-print-zone { display: flex; flex-direction: column; align-items: center; gap: 8mm; position: fixed; inset: 0; background: white; padding: 8mm; }
+  .carnet-print-zone > div { width: 85.6mm !important; height: 54mm !important; break-inside: avoid; box-shadow: none !important; border: 0.2mm dashed #94a3b8; }
+}
+
+@media print {
+  html, body { background: white !important; color: #111827 !important; }
+  aside, header, footer, button, input, select, textarea { display: none !important; }
+  main { width: 100% !important; }
+  .bg-slate-900\/70, .bg-slate-950, .bg-slate-950\/60 { background: white !important; }
+  .text-white, .text-slate-300, .text-slate-400, .text-slate-500 { color: #111827 !important; }
+  .border-slate-800, .border-slate-700 { border-color: #d1d5db !important; }
+  .overflow-x-auto { overflow: visible !important; }
+  table { min-width: 0 !important; }
+  tr, .rounded-2xl { break-inside: avoid; }
+}
+
+/* ===== Visor TV · animaciones de transición (10 opciones) ===== */
+@keyframes visFundido { from { opacity: 0; } to { opacity: 1; } }
+.vis-anim-fundido { animation: visFundido .8s ease both; }
+@keyframes visDeslizar { from { opacity: 0; transform: translateX(8%); } to { opacity: 1; transform: translateX(0); } }
+.vis-anim-deslizar { animation: visDeslizar .7s cubic-bezier(.22,.61,.36,1) both; }
+@keyframes visZoom { from { opacity: 0; transform: scale(1.12); } to { opacity: 1; transform: scale(1); } }
+.vis-anim-zoom { animation: visZoom 1s cubic-bezier(.16,.84,.44,1) both; }
+@keyframes visCubrir { from { opacity: 0; clip-path: inset(0 0 0 100%); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+.vis-anim-cubrir { animation: visCubrir .9s cubic-bezier(.65,0,.35,1) both; }
+@keyframes visVoltear { from { opacity: 0; transform: perspective(1400px) rotateY(-70deg); } to { opacity: 1; transform: perspective(1400px) rotateY(0deg); } }
+.vis-anim-voltear { animation: visVoltear .9s ease both; }
+@keyframes visDesenfoque { from { opacity: 0; filter: blur(22px); transform: scale(1.04); } to { opacity: 1; filter: blur(0); transform: scale(1); } }
+.vis-anim-desenfoque { animation: visDesenfoque 1s ease both; }
+@keyframes visBarrido { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.vis-anim-barrido { animation: visBarrido .8s linear both; }
+@keyframes visElevar { from { opacity: 0; transform: translateY(12%) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.vis-anim-elevar { animation: visElevar .8s cubic-bezier(.2,.7,.3,1) both; }
+@keyframes visRotar { from { opacity: 0; transform: rotate(-4deg) scale(1.08); } to { opacity: 1; transform: rotate(0deg) scale(1); } }
+.vis-anim-rotar { animation: visRotar 1s ease both; }
+@keyframes visRebote { 0% { opacity: 0; transform: translateY(-14%) scale(.94); } 55% { opacity: 1; transform: translateY(3%) scale(1.02); } 78% { transform: translateY(-1%) scale(.995); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+.vis-anim-rebote { animation: visRebote 1.05s cubic-bezier(.3,.7,.4,1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .vis-anim-fundido, .vis-anim-deslizar, .vis-anim-zoom, .vis-anim-cubrir, .vis-anim-voltear,
+  .vis-anim-desenfoque, .vis-anim-barrido, .vis-anim-elevar, .vis-anim-rotar, .vis-anim-rebote { animation: none; }
+}
+
+/* ===== Visor TV · pantalla de pelea: 10 estilos distintos ===== */
+@keyframes peleaEmber { 0% { transform: translateY(0) scale(1); opacity: .95; } 100% { transform: translateY(-115vh) scale(.35); opacity: 0; } }
+@keyframes peleaSnow { 0% { transform: translateY(-12vh) translateX(0); opacity: 0; } 12% { opacity: .9; } 100% { transform: translateY(112vh) translateX(5vw); opacity: .15; } }
+@keyframes peleaStar { 0%, 100% { opacity: .2; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.35); } }
+@keyframes peleaLightning { 0%, 90%, 100% { opacity: 0; } 91% { opacity: .85; } 92% { opacity: .12; } 93% { opacity: .7; } 95% { opacity: 0; } }
+@keyframes peleaPulseGlow { 0%, 100% { opacity: .3; } 50% { opacity: .8; } }
+@keyframes peleaGrid { 0% { background-position: 0 0; } 100% { background-position: 0 64px; } }
+@keyframes peleaGlitch { 0%, 100% { transform: translate(0); opacity: .9; } 20% { transform: translate(-6px, 2px); opacity: .75; } 40% { transform: translate(7px, -3px); opacity: .95; } 60% { transform: translate(-4px, 1px); opacity: .7; } 80% { transform: translate(5px, 0); opacity: .9; } }
+@keyframes peleaShimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+@keyframes peleaConfetti { 0% { transform: translateY(-12vh) rotate(0deg); opacity: 0; } 10% { opacity: 1; } 100% { transform: translateY(112vh) rotate(620deg); opacity: .85; } }
+@keyframes peleaBeam { 0%, 100% { opacity: .25; transform: rotate(var(--rot)) scaleY(1); } 50% { opacity: .7; transform: rotate(var(--rot)) scaleY(1.1); } }
+@keyframes peleaSun { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes peleaJitter { 0%, 100% { transform: translate(0); } 25% { transform: translate(-1px, 1px); } 50% { transform: translate(1px, -1px); } 75% { transform: translate(-1px, 0); } }
+.pelea-glitch .mk-shake { animation: peleaJitter .18s steps(2) infinite; }
+.pelea-glitch .mk-vs { animation: peleaJitter .3s steps(2) infinite; }
+.pelea-neon .mk-shake { text-shadow: 0 0 14px rgba(240, 171, 252, .55); }
+.pelea-oro .mk-shake { text-shadow: 0 0 16px rgba(252, 211, 77, .5); }
+.pelea-hielo .mk-shake { text-shadow: 0 0 16px rgba(125, 211, 252, .55); }
+.pelea-cosmos .mk-shake { text-shadow: 0 0 16px rgba(196, 181, 253, .55); }
+@media (prefers-reduced-motion: reduce) {
+  .pelea-glitch .mk-shake, .pelea-glitch .mk-vs { animation: none; }
+}
+
+/* ===== Sorteo · animaciones (ruleta, tragamonedas, bombo, confeti) ===== */
+@keyframes sorteoConfeti { 0% { transform: translateY(-12px) rotate(0deg); opacity: 1; } 100% { transform: translateY(60vh) rotate(680deg); opacity: .7; } }
+.sorteo-confeti { position: absolute; top: -12px; border-radius: 2px; animation: sorteoConfeti 2.8s ease-in forwards; }
+@keyframes sorteoBote { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+.sorteo-bola { animation: sorteoBote .7s ease-in-out infinite; }
+.sorteo-bola:nth-child(2n) { animation-delay: .12s; }
+.sorteo-bola:nth-child(3n) { animation-delay: .24s; }
+.sorteo-bola:nth-child(4n) { animation-delay: .36s; }
+@keyframes sorteoZoom { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.12); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+.sorteo-zoom { animation: sorteoZoom .6s cubic-bezier(.2,.9,.3,1.2) both; }
+@media (prefers-reduced-motion: reduce) {
+  .sorteo-confeti, .sorteo-bola, .sorteo-zoom { animation: none; }
+}

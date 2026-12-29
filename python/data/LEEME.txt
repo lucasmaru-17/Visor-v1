@@ -1,0 +1,5 @@
+Acá se guarda data/data.json, con TODO el estado del club (torneos, canchas, pedidos,
+reservas, caja, stock, cuotas...). Se crea solo al iniciar el servidor si no existe.
+
+IMPORTANTE: si ya estás usando el sistema con datos reales, NO reemplaces ni borres
+tu data.json. Solo copiá encima main.py y storage.py.

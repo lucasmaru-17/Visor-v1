@@ -1,0 +1,84 @@
+INICIAR EL SERVIDOR PYTHON (y solución al error "No module named 'logic'")
+==========================================================================
+
+EL ERROR
+--------
+main.py línea 36 hace "import logic". Si te sale:
+
+    ModuleNotFoundError: No module named 'logic'
+
+es porque en tu carpeta python/ faltan los archivos logic.py y tanteador.py: en la
+entrega anterior te pasé solamente main.py y storage.py. Ahora la carpeta está
+COMPLETA. Copiá TODOS estos archivos a tu carpeta python/ (en tu repo del GitHub
+la carpeta está en repo/python/):
+
+    main.py         (modificado: POST /api/pedidos y GET /api/pedidos/{id})
+    storage.py      (modificado: conserva canchas, pedidos, inscripciones, americanos)
+    logic.py        (NUEVO en esta entrega - es el que faltaba para el import)
+    tanteador.py    (NUEVO en esta entrega)
+    requirements.txt(NUEVO en esta entrega)
+    smoke_test.py   (pruebas, opcional)
+    README.md       (documentación del backend)
+    static/index.html (NUEVO: frontend ya compilado con Pedidos y Canchas)
+
+NO pises data/data.json si ya tenés datos reales: ahí está toda la base del club.
+
+CÓMO ARRANCAR
+-------------
+Abrí una terminal DENTRO de la carpeta python/:
+
+    cd python
+    python -m pip install -r requirements.txt
+    python main.py
+
+En Linux/Mac quizá sea python3 en vez de python:
+
+    cd python
+    python3 -m pip install -r requirements.txt
+    python3 main.py
+
+También funciona desde la carpeta del repo (Python agrega la carpeta del archivo
+al path automáticamente):
+
+    python python/main.py
+
+Deberías ver:
+
+    ========================================================
+      VISOR DE PÁDEL · http://localhost:3000/
+      Visor TV       · http://localhost:3000/?visor=1
+      Docs API       · http://localhost:3000/docs
+      Interfaz       · ...\static\index.html
+    ========================================================
+
+Abrí http://localhost:3000 en la PC del club. Para los celulares, usá la IP de
+esa PC en la misma Wi-Fi: http://192.168.1.20:3000 (esa dirección se carga en
+Pedidos -> Página del cliente · QR). El servidor escucha en 0.0.0.0:3000, así
+que no necesitás internet, solo la red local del club.
+
+SI SIGUE FALLANDO
+-----------------
+* "No module named 'logic'"      -> falta logic.py en la misma carpeta que main.py,
+                                    o estás ejecutando main.py desde otra carpeta.
+* "No module named 'fastapi'"    -> no instalaste las dependencias:
+                                    python -m pip install -r requirements.txt
+* "No module named 'uvicorn'"    -> ídem.
+* En Windows, si pip no se reconoce: py -m pip install -r requirements.txt
+                                  y py main.py
+* Ocupado el puerto 3000:        PORT=3001 python main.py  (o set PORT=3001 en Windows)
+
+VERIFICAR QUE TODO ESTÁ BIEN
+----------------------------
+    cd python
+    python smoke_test.py          -> "OK · 81 comprobaciones superadas"
+
+Y con el servidor andando, en otra terminal:
+
+    curl http://localhost:3000/api/health
+    curl http://localhost:3000/api/state
+
+DATOS
+-----
+El estado se guarda en python/data/data.json. Si no existe, el servidor lo crea
+vacío al arrancar; para tener los datos de ejemplo tocá «Datos demo» en la barra
+superior del Gestor.
